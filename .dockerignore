@@ -1,0 +1,10 @@
+.git
+.env
+.env.*
+.venv
+**/__pycache__
+**/node_modules
+**/dist
+data/*
+!data/.overture_release
+!data/file_index.parquet
